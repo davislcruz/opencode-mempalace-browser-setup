@@ -1,0 +1,9 @@
+{
+  "default_wing": "wing_general",
+  "wings": {
+    "wing_general": {
+      "type": "project",
+      "keywords": ["general", "default"]
+    }
+  }
+}

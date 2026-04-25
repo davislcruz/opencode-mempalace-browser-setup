@@ -1,0 +1,20 @@
+# Ignore everything by default
+*
+
+# Allow specific files and directories
+!README.md
+!setup.sh
+!setup-windows.ps1
+!setup-mempalace.sh
+!setup-browser-plugin.sh
+!config-files/
+!config-files/**
+!.gitignore
+!.git/
+
+# Ignore temporary and system files
+*.tmp
+*.log
+*.cache
+.DS_Store
+Thumbs.db
